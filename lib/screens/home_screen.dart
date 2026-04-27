@@ -28,13 +28,6 @@ class _HomeScreenState extends State<HomeScreen> {
         title: 'Hello from Home Screen!',
         body: 'Add button was pressed',
       );
-
-      if (!mounted) {
-        return;
-      }
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(const SnackBar(content: Text('Notification sent!')));
     } on FirebaseFunctionsException catch (error) {
       if (!mounted) {
         return;

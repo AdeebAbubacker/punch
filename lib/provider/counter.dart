@@ -24,12 +24,6 @@ class Counter extends StatelessWidget {
         title: 'Hello from Flutter!',
         body: 'Button was pressed',
       );
-
-      if (context.mounted) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(const SnackBar(content: Text('Notification sent!')));
-      }
     } on FirebaseFunctionsException catch (error) {
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
